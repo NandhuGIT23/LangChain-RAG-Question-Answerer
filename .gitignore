@@ -1,0 +1,34 @@
+# --- secrets ---
+.env
+.env.*
+
+# --- virtual environments ---
+.venv/
+venv/
+env/
+
+# --- python caches/build ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# --- test/type/lint caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- notebooks ---
+.ipynb_checkpoints/
+
+# --- editors/OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- RAG/vector stores (generated) ---
+vector_db/
